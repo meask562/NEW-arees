@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:arees.org.sa)",
+      "Bash(curl -sL \"https://arees.org.sa\" -o /tmp/arees_home.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -sL \"https://arees.org.sa/assets/css/design-system.css,style.css,b147\" -o /tmp/arees_style.css)",
+      "Bash(grep -oE \"#[0-9a-fA-F]{3,6}\")",
+      "Bash(curl -sL \"https://arees.org.sa/assets/images/logo%20\\(1\\).png\" -o /tmp/arees_logo.png)",
+      "Bash(python3 -m pip install --quiet --user Pillow)",
+      "Bash(python3 -c \"import PIL; print\\(PIL.__version__\\)\")",
+      "Bash(python3)",
+      "Bash(pnpm install:*)",
+      "Bash(corepack --version)",
+      "Bash(corepack enable:*)",
+      "Bash(pnpm --version)",
+      "Bash(pnpm typecheck:*)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm lint:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(mkdir -p _v1_snapshot)",
+      "Bash(cp -R src messages tailwind.config.ts _v1_snapshot/)",
+      "Bash(lsof -ti:3000 -ti:3001)",
+      "Bash(xargs -r kill -9)",
+      "Bash(mkdir -p _v3_snapshot)",
+      "Bash(cp -R src messages tailwind.config.ts _v3_snapshot/)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
